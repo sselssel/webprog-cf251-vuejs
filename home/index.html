@@ -9,12 +9,21 @@
 </head>
 <body>
 
-<h1>Vue Example</h1>
-
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
 <div id="app">
-  {{ message }}
+    <h1>Vue Example</h1>
+
+    <p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
+
+    <div>
+        {{ message }}
+    </div>
+
+    <section id="vfor-images">
+        <h2>v-for Directive Images</h2>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <img v-for="img in images" :src="img" alt="Vue v-for image" width="120">
+        </div>
+    </section>
 </div>
 
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>

@@ -2,13 +2,13 @@
   <h1>Food</h1>
   <div class="food-grid">
     <FoodItem />
-    <FoodItem />
-    <FoodItem />
+    <FoodItem2 />
   </div>
 </template>
 
 <script setup>
 import FoodItem from './components/FoodItem.vue'
+import FoodItem2 from './components/FoodItem2.vue'
 </script>
 
 <style scoped>

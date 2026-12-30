@@ -1,4 +1,19 @@
 <template>
-  <h1>Hello WEBPROG CF251 World!</h1>
-  <p>Added this line using Github.dev</p>
+  <h1>Food</h1>
+  <div class="food-grid">
+    <FoodItem />
+    <FoodItem />
+    <FoodItem />
+  </div>
 </template>
+
+<script setup>
+import FoodItem from './components/FoodItem.vue'
+</script>
+
+<style scoped>
+.food-grid {
+  display: flex;
+  gap: 12px;
+}
+</style>
